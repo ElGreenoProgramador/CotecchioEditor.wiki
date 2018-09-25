@@ -7,5 +7,5 @@ La guida spiegherà diversi aspetti:
 * [Creazione di un file](https://github.com/LordRibblesdale/CotecchioEditor/wiki/Creazione-di-un-file)
 * [Apertura di un file](https://github.com/LordRibblesdale/CotecchioEditor/wiki/Apertura-di-un-file)
 * [Esportazione di un file](https://github.com/LordRibblesdale/CotecchioEditor/wiki/Esportazione-di-un-file)
-* Ricerca di un giocatore
+* [Ricerca di un giocatore](https://github.com/LordRibblesdale/CotecchioEditor/wiki/Ricerca-di-un-giocatore)
 * Creazione o apertura di una Simulazione di gioco
