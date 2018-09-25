@@ -12,4 +12,4 @@ In questa schermata sono presenti 3 menu (di cui inizialmente solo uno di intere
 * Game contiene collegamenti per la simulazione di gioco
 ![](https://i.imgur.com/DiHfIMm.png)
 
-Molti pulsanti sono inizialmente disabilitati poichè non è ancora stato letto una lista per modificarla.
+Molti pulsanti sono inizialmente disabilitati poichè non è ancora stata letta una lista per modificarla.
