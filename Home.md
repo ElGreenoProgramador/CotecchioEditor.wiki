@@ -8,5 +8,4 @@ La guida spiegherà diversi aspetti:
 * Apertura di un file
 * Esportazione di un file
 * Ricerca di un giocatore
-* Opzioni grafiche del programma
 * Creazione o apertura di una Simulazione di gioco
