@@ -11,4 +11,6 @@ Una volta aperto il file, si otterrà una schermata simile a questa (con dovute 
 
 ![](https://i.imgur.com/6RuBvDL.png)
 
-> Nota: se un file era già stato creato ma non salvato, questo verrà sovrascritto. Metodi diversi di salvataggio verranno adottati in seguito
+> E' possibile aprire il file più recente direttamente dal pulsante Load:
+
+![](https://i.imgur.com/yBcw3VY.png)
