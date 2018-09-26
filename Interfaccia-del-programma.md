@@ -8,8 +8,8 @@ In questa schermata sono presenti 3 menu (di cui inizialmente solo uno di intere
 
 * Edit contiene un tasto per la ricerca (presente anche sulla barra laterale) e per la visualizzazione della lista giocatori presenti
 ![](https://i.imgur.com/tVRgi0w.png)
-> E' stato aggiunto di recente il pulsante Settings, il quale aprirà una finestra per la gestione del tempo di salvataggio automatico
-![](https://i.imgur.com/OdR5XiS.png)
+> E' stato aggiunto di recente il pulsante Settings, il quale aprirà una finestra per la gestione del tempo di salvataggio automatico e della lingua
+![](https://i.imgur.com/vLg0KKz.png)
 
 * Game contiene collegamenti per la simulazione di gioco
 ![](https://i.imgur.com/DiHfIMm.png)
